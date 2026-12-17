@@ -1,0 +1,30 @@
+[package]
+name = "cmdfence"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Command policy wrapper, streaming secret redactor, and JSONL audit log for AI coding agents"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/RangRangg/cmdfence"
+keywords = ["cli", "security", "ai-agents", "redaction", "firewall"]
+categories = ["command-line-utilities", "development-tools"]
+
+[dependencies]
+anyhow = "1.0"
+clap = { version = "4.6", features = ["derive"] }
+dirs = "7.0"
+globset = "0.4"
+regex = "1.11"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+toml = "1.2"
+
+[dev-dependencies]
+tempfile = "3.19"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
