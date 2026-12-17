@@ -246,6 +246,11 @@ pattern = "inttok_[A-Za-z0-9]{24,}"
 | `126` | Blocked by policy (`deny`, or `ask` without interactive approval) |
 | other | Exit status forwarded from the executed child process |
 
+## Companion tools
+
+- [ctxdu](https://github.com/RangRangg/ctxdu): inspect token overhead across AI coding agent rules, skills, and MCP server schemas.
+- [symatlas](https://github.com/RangRangg/symatlas): parallel repository symbol map, dependency graph generator, and stdio MCP server.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
